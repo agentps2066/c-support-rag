@@ -259,11 +259,17 @@ with st.sidebar:
         os.makedirs(data_dir, exist_ok=True)
         dest_path = os.path.join(data_dir, uploaded_file.name)
         
-        # Save uploaded file
         with open(dest_path, "wb") as f:
             f.write(uploaded_file.getbuffer())
             
-        st.info("Document saved. Rebuild search index to apply changes.")
+        st.info("Document saved. Click 'Rebuild Search Index' below to merge it into the database.")
+    
+    st.markdown(
+        "<div style='font-size:0.75rem;color:#64748b;margin-top:-8px;line-height:1.3;'>"
+        "Uploads will be processed alongside the default GigaCorp FAQ."
+        "</div>",
+        unsafe_allow_html=True
+    )
 
     st.markdown('<hr class="sidebar-divider">', unsafe_allow_html=True)
 
@@ -362,6 +368,20 @@ if not st.session_state.chat_display:
             </div>
             """,
             unsafe_allow_html=True,
+        )
+
+    with st.expander("About this assistant"):
+        st.markdown(
+            """
+            This tool uses **Retrieval-Augmented Generation (RAG)**
+            and conversational memory to answer support queries.
+
+            **Workflow:**
+            1. Search: The query is matched against GigaCorp's local FAISS vector store containing default FAQ sheets and any uploaded documents.
+            2. Retrieve: Chunks from the parsed files are retrieved as context.
+            3. Answer: Gemini 3.1 Flash Lite synthesises a response based on the context.
+            4. History: Conversation memory allows natural follow-up questions.
+            """
         )
 
     # Clickable Suggested Queries to assist testing
