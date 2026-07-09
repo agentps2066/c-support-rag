@@ -246,6 +246,27 @@ with st.sidebar:
 
     st.markdown('<hr class="sidebar-divider">', unsafe_allow_html=True)
 
+    # Document Uploader
+    st.markdown('<div class="sidebar-subtitle">Upload Document (.txt, .pdf)</div>', unsafe_allow_html=True)
+    uploaded_file = st.file_uploader(
+        "Upload document",
+        type=["pdf", "txt"],
+        label_visibility="collapsed"
+    )
+    
+    if uploaded_file is not None:
+        data_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+        os.makedirs(data_dir, exist_ok=True)
+        dest_path = os.path.join(data_dir, uploaded_file.name)
+        
+        # Save uploaded file
+        with open(dest_path, "wb") as f:
+            f.write(uploaded_file.getbuffer())
+            
+        st.info("Document saved. Rebuild search index to apply changes.")
+
+    st.markdown('<hr class="sidebar-divider">', unsafe_allow_html=True)
+
     # Sidebar Actions
     if st.button("Clear History", use_container_width=True):
         st.session_state.messages = []

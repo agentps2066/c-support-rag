@@ -48,17 +48,26 @@ User Question
 
 ---
 
-## Features
-
 | Feature | Details |
 |---|---|
-| 🔍 **RAG** | FAISS similarity search over chunked GigaCorp FAQ |
+| 🔍 **RAG** | FAISS similarity search over custom chunked documents |
+| 📁 **Dynamic Ingestion** | Supports parsing both `.txt` and `.pdf` documents uploaded via UI |
 | 🧠 **Multi-turn Memory** | Full conversation history passed to LangGraph on every turn |
 | 📚 **Source Citations** | Every answer links back to the source FAQ section & chunk ID |
 | ✍️ **Question Condensation** | Follow-up questions auto-rewritten into standalone queries |
 | 🎨 **Custom Theme** | Clean dark slate dark-theme designed for desktop customer support desks |
 | ⚡ **Cost-Efficient** | Gemini 3.1 Flash Lite for execution nodes — high quality at low cost |
 | 🔒 **Secure** | API key loaded from `.env` via `python-dotenv`, never hard-coded |
+
+---
+
+## Vector Database: Why FAISS over Chroma?
+
+This project uses **FAISS (Facebook AI Similarity Search)** instead of Chroma for the vector database. Here is the design justification:
+
+1. **Lightweight and CPU-optimized**: FAISS-CPU compiles into a highly lightweight package with minimal overhead, which is ideal for standard CPU hosting servers (such as Streamlit Community Cloud).
+2. **Simplified Deployment Footprint**: Chroma relies on SQLite and complex C++ binary build chains (`hnswlib`), which often run into deployment errors or compiler version mismatches inside containerized hosting platforms. FAISS runs purely as an in-memory or file-persisted flat index with zero external database dependencies.
+3. **Low-latency Local Persistence**: FAISS writes directly to simple local files (`index.faiss`, `index.pkl`) that can be loaded in milliseconds without managing a running database process or locking issues.
 
 ---
 
@@ -102,18 +111,21 @@ GOOGLE_API_KEY=your-key-here...
 
 ### 4. Build the FAISS knowledge index
 
-Run this **once** (and any time you update `data/gigacorp_faq.txt`):
+Run this **once** (and any time you add or change files in the `data/` directory):
 
 ```bash
 python -m vector_store.build_index
 ```
 
+The script will dynamically scan the `data/` folder and parse all `.txt` and `.pdf` files found, using the filename as the default section category if no custom `## Section:` header is present in the text.
+
 Expected output:
 ```
-Loading document: ...gigacorp_faq.txt
-Total chunks created: 61
+Loading document: gigacorp_faq.txt
+Loading document: Returns_Policy.pdf
+Total chunks created: 94
 Embedding chunks using gemini-embedding-2...
-FAISS index built and saved to '...faiss_index' (61 chunks).
+FAISS index built and saved to '...faiss_index' (94 chunks).
 ```
 
 ### 5. Launch the app
@@ -122,7 +134,7 @@ FAISS index built and saved to '...faiss_index' (61 chunks).
 streamlit run app.py
 ```
 
-Open **http://localhost:8501** in your browser.
+Open **http://localhost:8501** in your browser. You can also upload files dynamically from the app sidebar and trigger a rebuild of the search index directly from the interface.
 
 #### Windows one-liner (PowerShell)
 

@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from typing import List
 
-from langchain_community.document_loaders import TextLoader
+from langchain_community.document_loaders import TextLoader, PyPDFLoader
 from langchain_community.vectorstores import FAISS
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -20,7 +20,7 @@ load_dotenv()
 _HERE = Path(__file__).resolve().parent
 _PROJECT_ROOT = _HERE.parent
 
-FAQ_PATH = _PROJECT_ROOT / "data" / "gigacorp_faq.txt"
+DATA_DIR = _PROJECT_ROOT / "data"
 INDEX_DIR = _HERE / "faiss_index"
 
 CHUNK_SIZE = 1000
@@ -29,55 +29,77 @@ CHUNK_OVERLAP = 100
 _SECTION_RE = re.compile(r"##\s*Section:\s*(.+)", re.IGNORECASE)
 
 
-def _extract_section(text: str) -> str:
+def _extract_section(text: str, default_name: str) -> str:
     match = _SECTION_RE.search(text)
     if match:
         return match.group(1).strip()
-    return "General"
-
-
-def _attach_metadata(chunks: List[Document]) -> List[Document]:
-    for i, chunk in enumerate(chunks):
-        section = _extract_section(chunk.page_content)
-        chunk.metadata.update(
-            {
-                "source": FAQ_PATH.name,
-                "chunk_id": i,
-                "section": section,
-            }
-        )
-    return chunks
+    return default_name
 
 
 def build_index() -> None:
-    if not FAQ_PATH.exists():
-        raise FileNotFoundError(f"FAQ file not found at '{FAQ_PATH}'")
+    if not DATA_DIR.exists():
+        raise FileNotFoundError(f"Data directory not found at '{DATA_DIR}'")
 
-    print(f"Loading document: {FAQ_PATH}")
-    loader = TextLoader(str(FAQ_PATH), encoding="utf-8")
-    documents = loader.load()
+    # Find all .txt and .pdf files in data folder
+    supported_extensions = [".txt", ".pdf"]
+    files = [p for p in DATA_DIR.iterdir() if p.suffix.lower() in supported_extensions]
+
+    if not files:
+        raise ValueError(f"No .txt or .pdf files found in '{DATA_DIR}'")
+
+    all_chunks: List[Document] = []
+    chunk_counter = 0
 
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=CHUNK_SIZE,
         chunk_overlap=CHUNK_OVERLAP,
         separators=["\n\n", "\n", ". ", " ", ""],
     )
-    chunks = splitter.split_documents(documents)
 
-    if not chunks:
-        raise ValueError("Text splitter produced 0 chunks.")
+    for file_path in files:
+        print(f"Loading document: {file_path.name}")
+        
+        if file_path.suffix.lower() == ".txt":
+            loader = TextLoader(str(file_path), encoding="utf-8")
+        else:
+            loader = PyPDFLoader(str(file_path))
+            
+        try:
+            documents = loader.load()
+        except Exception as e:
+            print(f"Error loading {file_path.name}: {e}. Skipping.", file=sys.stderr)
+            continue
 
-    chunks = _attach_metadata(chunks)
-    print(f"Total chunks created: {len(chunks)}")
+        chunks = splitter.split_documents(documents)
+        
+        # Attach metadata to chunks from this file
+        default_section = file_path.stem.replace("_", " ").title() # E.g. "gigacorp_faq" -> "Gigacorp Faq"
+        for chunk in chunks:
+            section = _extract_section(chunk.page_content, default_section)
+            chunk.metadata.update(
+                {
+                    "source": file_path.name,
+                    "chunk_id": chunk_counter,
+                    "section": section,
+                }
+            )
+            chunk_counter += 1
+            
+        all_chunks.extend(chunks)
 
+    if not all_chunks:
+        raise ValueError("No chunks created from the documents. Verify files are not empty.")
+
+    print(f"Total chunks created: {len(all_chunks)}")
     print("Embedding chunks using gemini-embedding-2...")
+    
     embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-2")
-    faiss_store = FAISS.from_documents(chunks, embeddings)
+    faiss_store = FAISS.from_documents(all_chunks, embeddings)
 
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
     faiss_store.save_local(str(INDEX_DIR))
 
-    print(f"FAISS index built and saved to '{INDEX_DIR}' ({len(chunks)} chunks).")
+    print(f"FAISS index built and saved to '{INDEX_DIR}' ({len(all_chunks)} chunks).")
 
 
 if __name__ == "__main__":
