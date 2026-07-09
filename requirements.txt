@@ -1,0 +1,21 @@
+# GigaCorp Customer Support RAG — Python 3.11
+# Generated for Streamlit Community Cloud deployment
+# Install with: pip install -r requirements.txt
+
+# ── Streamlit UI ───────────────────────────────────────────────────────────
+streamlit>=1.35.0,<2.0.0
+
+# ── LangChain (split-package era, >=0.2 API) ──────────────────────────────
+langchain-core>=0.2.38,<0.4.0
+langchain-google-genai>=1.0.0,<3.0.0
+langchain-community>=0.2.17,<0.4.0
+langchain-text-splitters>=0.2.4,<0.4.0
+
+# ── LangGraph ─────────────────────────────────────────────────────────────
+langgraph>=0.2.27,<0.4.0
+
+# ── Vector store ──────────────────────────────────────────────────────────
+faiss-cpu>=1.8.0,<2.0.0
+
+# ── Environment / utilities ───────────────────────────────────────────────
+python-dotenv>=1.0.1,<2.0.0

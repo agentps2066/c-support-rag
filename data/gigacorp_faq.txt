@@ -1,0 +1,748 @@
+================================================================================
+GIGACORP CUSTOMER SUPPORT — FREQUENTLY ASKED QUESTIONS (FAQ)
+Version 4.2  |  Last Updated: July 2026
+================================================================================
+Welcome to the GigaCorp FAQ. This document covers our most commonly asked
+questions across all support categories. For issues not addressed here, please
+contact our support team at support@gigacorp.com or call 1-800-GIGA-HELP.
+================================================================================
+
+
+================================================================================
+## Section: Shipping Policies
+================================================================================
+
+Q: What are GigaCorp's domestic shipping options within the United States?
+A: GigaCorp offers three domestic shipping tiers for customers in the contiguous
+   United States:
+   1. Standard Shipping (FREE on orders over $50, otherwise $5.99) — Estimated
+      delivery in 5–7 business days via USPS or FedEx Ground.
+   2. Expedited Shipping ($12.99) — Estimated delivery in 2–3 business days via
+      FedEx Express or UPS 2-Day.
+   3. Overnight Shipping ($29.99) — Next business day delivery when ordered
+      before 2:00 PM EST Monday through Friday. Orders placed on weekends or
+      holidays ship the next business day.
+   Alaska, Hawaii, and US Territories (Puerto Rico, Guam, USVI) qualify for
+   Standard and Expedited only; Overnight is not available for these regions.
+   Delivery estimates begin from the date the order ships, not the order date.
+
+Q: How long does it take for GigaCorp to process and ship an order?
+A: Most orders placed before 2:00 PM EST on a business day are processed and
+   handed off to the carrier the same day. Orders placed after 2:00 PM EST, on
+   weekends, or on US federal holidays are processed on the next business day.
+   During peak seasons (Black Friday, Cyber Monday, holiday periods in December),
+   processing times may extend by 1–2 business days. You will receive a shipping
+   confirmation email with a tracking number as soon as your order is dispatched.
+
+Q: Does GigaCorp ship internationally?
+A: Yes, GigaCorp ships to over 60 countries worldwide. Our international shipping
+   program covers major markets in Europe, Asia-Pacific, South Asia, Latin
+   America, and the Middle East. Countries currently supported include (but are
+   not limited to): Canada, United Kingdom, Germany, France, Australia, India,
+   Japan, Singapore, UAE, Brazil, and Mexico. To check if your specific country
+   is supported, visit gigacorp.com/shipping-zones or contact our support team.
+
+Q: Do you ship to India? What are the shipping costs and timelines?
+A: Yes, GigaCorp proudly ships to India. We offer the following shipping options
+   for Indian customers:
+   1. GigaCorp Standard International ($14.99 USD) — Delivered in 10–18 business
+      days. Shipped via India Post partnership or DHL eCommerce. Tracking is
+      available but updates may be infrequent once the package enters India Post's
+      network.
+   2. GigaCorp Express International ($34.99 USD) — Delivered in 5–8 business
+      days via FedEx International Priority or DHL Express. Full door-to-door
+      tracking with proactive notifications.
+   3. GigaCorp Premium International ($59.99 USD) — Delivered in 3–5 business
+      days via FedEx International First or DHL Express Worldwide. Includes
+      priority customs clearance assistance and dedicated tracking support.
+   All prices are in USD. Delivery estimates are from the ship date and are
+   subject to customs clearance times, which can vary. GigaCorp cannot guarantee
+   delivery by a specific date for international orders.
+
+Q: What customs duties and import taxes apply for orders shipped to India?
+A: All orders shipped to India are subject to Indian customs regulations and may
+   incur import duties, GST (Goods and Services Tax), and other applicable fees
+   levied by the Indian Customs authority. These charges are NOT included in
+   GigaCorp's product price or shipping fee.
+   - Basic Customs Duty (BCD): Varies by product category (typically 10%–20%
+     for electronics).
+   - Integrated GST (IGST): Applied on the assessable value + BCD (typically
+     18% for electronics).
+   - Social Welfare Surcharge (SWS): 10% on the BCD amount.
+   The customer/recipient is solely responsible for paying all customs duties
+   and taxes upon delivery. GigaCorp cannot predict exact duty amounts, as they
+   depend on current Indian tariff schedules and the customs officer's assessment.
+   We recommend using India's CBIC Duty Calculator (cbic.gov.in) for estimates.
+   If a package is refused or unclaimed due to duty non-payment, the shipment
+   will be returned to GigaCorp and a refund will be issued minus original
+   shipping costs and any return shipping fees we incur.
+
+Q: Are there any products GigaCorp cannot ship to India?
+A: Yes. Due to Indian import regulations and international export control laws,
+   the following product categories cannot be shipped to India:
+   - High-powered radio transmitters (above permitted TRAI spectrum limits)
+   - Certain encryption hardware without prior DGFT (Directorate General of
+     Foreign Trade) clearance
+   - Products containing lithium batteries exceeding 100Wh may be subject to
+     airline cargo restrictions, which can delay express shipments
+   - Products on the US Commerce Control List (CCL) requiring Export Control
+     Classification Number (ECCN) licenses
+   If you attempt to order a restricted item for delivery to India, our system
+   will notify you at checkout and that item will be removed from your order.
+   Contact trade@gigacorp.com for questions about specific product eligibility.
+
+Q: How do I track my GigaCorp shipment?
+A: Once your order ships, you will receive an automated email with:
+   - Your GigaCorp Order Number
+   - The carrier name (FedEx, DHL, USPS, UPS, etc.)
+   - A tracking number with a direct link to the carrier's tracking page
+   You can also track your order by:
+   1. Logging into your GigaCorp account at gigacorp.com/my-orders
+   2. Entering your order number and email on gigacorp.com/track
+   3. Texting your order number to 44422 (US customers only)
+   For international orders, note that tracking updates may pause for several
+   days when the package clears customs — this is normal and does not indicate
+   a problem with your shipment.
+
+Q: My tracking number shows "delivered" but I haven't received my package. What should I do?
+A: If the carrier marks your package as delivered but you haven't received it:
+   1. Wait 24 hours — carriers sometimes scan packages as delivered prematurely.
+   2. Check with neighbors or building management in case it was left with them.
+   3. Look for a carrier "sorry we missed you" notice at your door or mailbox.
+   4. Contact the carrier directly with your tracking number to open an inquiry.
+   5. If not resolved within 48 hours, contact GigaCorp support at
+      support@gigacorp.com with your order number. We will open a trace with the
+      carrier and, if the package is confirmed lost, issue a replacement or full
+      refund at no additional cost to you.
+   For orders over $200, we require a signed declaration form before processing
+   a lost-package claim.
+
+Q: Does GigaCorp offer free shipping?
+A: Yes. GigaCorp offers free standard domestic shipping (US only) on all orders
+   totaling $50 or more after discounts and before tax. There is no free shipping
+   threshold for international orders. GigaCorp Pro and Enterprise subscribers
+   (see Service Tiers section) receive additional shipping benefits including
+   free expedited domestic shipping and discounts on international shipping.
+
+Q: What happens if my package is damaged during shipping?
+A: GigaCorp includes shipping insurance on all orders. If your package arrives
+   visibly damaged:
+   1. Take clear photos of the damaged outer packaging AND the damaged product
+      before opening fully, if possible.
+   2. Note the damage on the carrier's delivery receipt if signing for the
+      package.
+   3. Email support@gigacorp.com with your order number and photos within 7
+      days of delivery.
+   We will arrange a free replacement shipment or issue a full refund. Do NOT
+   discard the damaged packaging — we may request it be held for carrier
+   inspection.
+
+Q: Can I ship to an address different from my billing address?
+A: Yes. During checkout, you can specify a separate shipping address. This is
+   useful for sending gifts directly to recipients. For orders above $500 being
+   shipped to a new address, our fraud prevention system may request additional
+   identity verification via email before the order is processed.
+
+
+================================================================================
+## Section: Returns & Refunds
+================================================================================
+
+Q: What is GigaCorp's return policy?
+A: GigaCorp offers a 30-day return window for most products. You may return
+   eligible items within 30 calendar days of the delivery date for a full refund
+   to your original payment method, provided the item is:
+   - In its original, unused condition
+   - In the original packaging with all accessories, manuals, and inserts
+   - Accompanied by the original receipt or proof of purchase (your order number)
+   Items showing signs of use, damage caused by the customer, or missing
+   components will be subject to a restocking fee of up to 25% of the purchase
+   price, or may be refused at GigaCorp's discretion.
+
+Q: How do I initiate a return?
+A: To start a return:
+   1. Log in to your GigaCorp account at gigacorp.com/my-orders.
+   2. Select the order containing the item(s) you wish to return.
+   3. Click "Return Item(s)" and follow the on-screen prompts.
+   4. Select your reason for return from the dropdown menu.
+   5. You will receive a prepaid return shipping label via email within 24 hours
+      (for US customers). International customers will receive return instructions
+      and are responsible for return shipping costs (see below).
+   6. Pack the item securely, attach the label, and drop it off at the designated
+      carrier location within 14 days of receiving the label.
+   If you cannot access your online account, contact support@gigacorp.com or
+   call 1-800-GIGA-HELP and a support agent will initiate the return for you.
+
+Q: Who pays for return shipping?
+A: Return shipping costs depend on the reason for return:
+   - Defective, damaged, or incorrect item: GigaCorp covers all return shipping
+     costs. A free prepaid label is provided.
+   - Change of mind, ordered wrong item, or no longer needed: US customers
+     receive a prepaid label, but the original outbound shipping cost ($5.99–
+     $29.99) is deducted from the refund. International customers are responsible
+     for all return shipping costs and must use a trackable method.
+   For international returns, we recommend using DHL or FedEx with insurance,
+   as GigaCorp is not responsible for return packages lost in transit without
+   tracking.
+
+Q: How long does it take to receive a refund?
+A: Refund timelines after GigaCorp receives and inspects your return:
+   - Credit/Debit Cards (Visa, Mastercard, Amex, Discover): 3–5 business days
+     after refund is approved. Your bank may take an additional 2–5 business days
+     to post the credit to your statement.
+   - PayPal: 1–2 business days after approval.
+   - GigaCorp Store Credit: Issued immediately upon refund approval.
+   - Bank Transfer / ACH (for Enterprise accounts): 5–7 business days.
+   You will receive an email confirmation the moment your refund is processed.
+   The entire process from when we receive your return to when you see the money
+   is typically 5–10 business days for card payments.
+
+Q: What items are non-returnable?
+A: The following items CANNOT be returned under any circumstances:
+   - Downloaded software, digital licenses, or activation keys (once delivered)
+   - Consumable items that have been opened (ink cartridges, batteries packs,
+     filter media, etc.)
+   - Personalized or custom-engraved products
+   - Hazardous materials or items with lithium batteries that have been installed
+   - Items explicitly marked as "Final Sale" or "Non-Returnable" on the product
+     page at the time of purchase
+   - Gift cards and store credit vouchers
+   - Subscription fees for GigaCorp Basic, Pro, or Enterprise service plans
+     (see our cancellation policy in the Service Tiers section)
+   If you received one of these items in a damaged or defective condition,
+   different rules may apply — contact support@gigacorp.com immediately.
+
+Q: Can I exchange a product instead of getting a refund?
+A: GigaCorp does not offer direct exchanges. If you want a different product,
+   size, color, or configuration, please initiate a return for the original item
+   and place a new order. If the item was defective or damaged, we will send a
+   replacement of the same product at no charge — this is not counted against
+   your 30-day return window.
+
+Q: I received the wrong item. What do I do?
+A: We sincerely apologize! If you received an item that does not match your
+   order:
+   1. Do not open or use the incorrect item if possible.
+   2. Contact support@gigacorp.com within 7 days of delivery.
+   3. Include your order number, a photo of the item received, and a photo of
+      the shipping label.
+   GigaCorp will arrange free return pickup of the wrong item and ship the
+   correct item via expedited shipping at no extra cost to you. If the correct
+   item is out of stock, we will offer a full refund or a comparable substitute.
+
+Q: Can I return an international order to GigaCorp?
+A: Yes, international orders are eligible for the same 30-day return window.
+   However, international customers are responsible for all return shipping costs
+   and import/export duties associated with the return. We strongly recommend
+   using a tracked, insured service. Mark the package as "Returned Merchandise"
+   on customs documents to avoid additional duties.
+   Return address: GigaCorp Returns Center, 4500 Innovation Blvd, Suite 100,
+   Austin, TX 78701, USA.
+   Refunds will be issued in USD to the original payment method. Currency
+   fluctuations between your purchase date and refund date may result in minor
+   differences in the amount received in your local currency.
+
+Q: What if I miss the 30-day return window?
+A: Returns requested after 30 days from delivery are generally not accepted.
+   However, if the product has a manufacturing defect that becomes apparent after
+   the return window, it may still be covered under GigaCorp's product warranty
+   (typically 1 year). Contact warranty@gigacorp.com with details and we will
+   assess the issue on a case-by-case basis.
+
+
+================================================================================
+## Section: Business Hours
+================================================================================
+
+Q: When is GigaCorp customer support available?
+A: GigaCorp's primary customer support operates during the following hours:
+   - Monday through Friday: 9:00 AM – 6:00 PM Eastern Standard Time (EST)
+   - Saturday: 10:00 AM – 2:00 PM EST (Limited support — email and chat only)
+   - Sunday: Closed
+   Our support team is available via:
+   - Live Chat: gigacorp.com/support (Mon–Fri 9AM–6PM EST, Sat 10AM–2PM EST)
+   - Email: support@gigacorp.com (responses within 1 business day)
+   - Phone: 1-800-GIGA-HELP / 1-800-444-2435 (Mon–Fri 9AM–6PM EST)
+   - Community Forum: forum.gigacorp.com (24/7 peer and staff responses)
+
+Q: Does GigaCorp have an emergency support line?
+A: Yes. GigaCorp operates a 24/7 Emergency Support Line exclusively for
+   Enterprise-tier subscribers experiencing critical service outages or system
+   failures that impact business operations.
+   Emergency Line (Enterprise Only): 1-800-GIGA-CRIT / 1-800-444-2274
+   When calling, you will be prompted for your Enterprise Account ID and an
+   emergency PIN set during onboarding. Without these credentials, the call
+   will be directed to our standard next-business-day queue.
+   Pro-tier subscribers experiencing critical issues outside business hours
+   may email critical@gigacorp.com, which is monitored 24/7 and typically
+   receives a response within 4 hours.
+   Basic-tier subscribers do not have access to after-hours emergency support.
+
+Q: What holidays does GigaCorp observe? Will support be unavailable?
+A: GigaCorp observes the following US federal and company holidays each year.
+   Support channels (phone, live chat) are CLOSED on these days. Email and
+   the self-service portal remain available, but responses will be delayed to
+   the next business day:
+   - New Year's Day (January 1)
+   - Martin Luther King Jr. Day (third Monday in January)
+   - Presidents' Day (third Monday in February)
+   - Memorial Day (last Monday in May)
+   - Juneteenth National Independence Day (June 19)
+   - Independence Day (July 4)
+   - Labor Day (first Monday in September)
+   - Thanksgiving Day (fourth Thursday in November)
+   - Day after Thanksgiving (Black Friday — offices closed, but email monitored)
+   - Christmas Eve (December 24 — limited hours, 9AM–12PM EST)
+   - Christmas Day (December 25)
+   - New Year's Eve (December 31 — limited hours, 9AM–12PM EST)
+   GigaCorp will announce any additional unplanned closures on our status page
+   at status.gigacorp.com at least 48 hours in advance where possible.
+
+Q: What time zone does GigaCorp support operate in?
+A: All published support hours are in Eastern Time (ET), which is Eastern
+   Standard Time (EST, UTC-5) from the first Sunday in November through the
+   second Sunday in March, and Eastern Daylight Time (EDT, UTC-4) during the
+   remainder of the year.
+   For international customers:
+   - India (IST, UTC+5:30): GigaCorp opens at 7:30 PM IST (Mon–Fri)
+   - UK (GMT/BST): GigaCorp opens at 2:00 PM GMT / 3:00 PM BST
+   - Australia (AEST, UTC+10): GigaCorp opens at 11:00 PM AEST (next calendar
+     day for some time zones)
+   We recommend emailing support@gigacorp.com for queries if you are in a
+   time zone where real-time support hours are inconvenient.
+
+Q: How long does it take to get a response to an email support request?
+A: Our target email response times by tier:
+   - Enterprise: Within 2 business hours during business hours, 4 hours 24/7
+     for critical issues sent to critical@gigacorp.com.
+   - Pro: Within 4 business hours.
+   - Basic: Within 1 business day (up to 24 hours).
+   During high-volume periods (post-product launches, promotions), response
+   times may extend. We will proactively update our status page if delays exceed
+   24 hours.
+
+
+================================================================================
+## Section: Service Tiers
+================================================================================
+
+Q: What service tiers does GigaCorp offer?
+A: GigaCorp offers three service tiers designed for different customer needs:
+   1. GigaCorp Basic — For individuals and hobbyists
+   2. GigaCorp Pro — For small to medium-sized businesses and power users
+   3. GigaCorp Enterprise — For large organizations with complex requirements
+   Each tier builds on the previous, so Pro includes everything in Basic, and
+   Enterprise includes everything in Pro (plus exclusive Enterprise features).
+
+Q: What is included in GigaCorp Basic?
+A: GigaCorp Basic is our entry-level tier, priced at $9.99/month (or $99/year,
+   saving 17%). It includes:
+   - Access to GigaCorp's core product suite (up to 3 connected devices)
+   - 10 GB cloud storage
+   - Standard email support (response within 1 business day)
+   - Access to the GigaCorp Community Forum
+   - Monthly usage reports
+   - Up to 5 user accounts
+   - Standard SLA: 99.5% uptime guarantee
+   - Software updates included
+   Basic is NOT eligible for phone support, live chat, or after-hours emergency
+   support.
+
+Q: What is included in GigaCorp Pro?
+A: GigaCorp Pro is priced at $49.99/month (or $499/year, saving 17%). It
+   includes everything in Basic, plus:
+   - Up to 25 connected devices
+   - 100 GB cloud storage
+   - Priority email support (response within 4 business hours)
+   - Live chat support during business hours (Mon–Fri 9AM–6PM EST)
+   - Phone support during business hours
+   - Advanced analytics dashboard with real-time reporting
+   - API access (up to 50,000 API calls/month)
+   - Up to 25 user accounts with role-based access control (RBAC)
+   - Pro SLA: 99.9% uptime guarantee with credits for violations
+   - Free expedited domestic shipping on hardware orders
+   - 10% discount on international shipping
+   - Access to beta features before general availability
+   - Dedicated account manager (shared pool, not a named individual)
+
+Q: What is included in GigaCorp Enterprise?
+A: GigaCorp Enterprise is our flagship offering, priced starting at $299/month
+   (custom pricing available for large deployments — contact sales@gigacorp.com).
+   It includes everything in Pro, plus:
+   - Unlimited connected devices
+   - 1 TB cloud storage (expandable at $0.02/GB beyond 1 TB)
+   - Named dedicated account manager
+   - 24/7 Emergency Support Line (1-800-GIGA-CRIT)
+   - Priority phone escalation with < 15 minute response
+   - Unlimited API calls
+   - Unlimited user accounts with advanced SSO (SAML 2.0, OIDC)
+   - Custom SLA: 99.99% uptime guarantee with contractual financial credits
+   - Custom integrations and professional services (scoped separately)
+   - On-site training sessions (up to 2 per year, travel costs excluded)
+   - Security audit reports and compliance documentation (SOC 2, HIPAA, GDPR
+     upon request)
+   - Custom contract terms, including multi-year pricing locks
+   - White-glove onboarding with a dedicated implementation engineer
+
+Q: How do the SLAs differ between tiers?
+A: GigaCorp's Service Level Agreements (SLAs) by tier:
+
+   BASIC (99.5% uptime):
+   - Allows up to ~3.65 hours of downtime per month
+   - No financial credits for downtime
+   - Notification via email if outages exceed 30 minutes
+
+   PRO (99.9% uptime):
+   - Allows up to ~43.8 minutes of downtime per month
+   - Service credits: 5% of monthly fee per hour of downtime beyond SLA
+   - Proactive notification within 15 minutes of detected outage
+   - Incident postmortem report provided within 5 business days
+
+   ENTERPRISE (99.99% uptime):
+   - Allows up to ~4.38 minutes of downtime per month
+   - Service credits: 10% of monthly fee per hour of downtime beyond SLA,
+     up to 100% of the monthly fee
+   - Proactive notification within 5 minutes via phone and email
+   - Dedicated incident response team
+   - RCA (Root Cause Analysis) report within 48 hours
+   - Contractually binding SLA with legal remedies
+
+Q: How do I upgrade or downgrade my service tier?
+A: To change your service tier:
+   1. Log in at gigacorp.com/account/subscription.
+   2. Click "Change Plan."
+   3. Select your desired tier and confirm.
+   Upgrades take effect immediately — you will be charged a prorated amount for
+   the remainder of your current billing cycle, and your new tier's features
+   will be enabled right away.
+   Downgrades take effect at the start of your next billing cycle. You will
+   continue to enjoy your current tier's features until then.
+   Enterprise customers must contact their account manager or email
+   sales@gigacorp.com to modify their contract, as Enterprise agreements often
+   include custom terms.
+
+Q: Can I try GigaCorp Pro or Enterprise before committing?
+A: Yes. GigaCorp offers:
+   - GigaCorp Pro: 14-day free trial (credit card required, no charge if
+     cancelled within 14 days).
+   - GigaCorp Enterprise: 30-day proof-of-concept (POC) engagement at no cost
+     for qualified prospects with 50+ seats. Contact sales@gigacorp.com.
+   You can only use one free trial per account. If you've previously used a
+   trial, contact support to discuss your options.
+
+Q: What happens to my data if I cancel my subscription?
+A: Upon cancellation:
+   - Your account is downgraded to a read-only state for 30 days so you can
+     export your data.
+   - After 30 days, data is scheduled for deletion per GigaCorp's data retention
+     policy.
+   - You can reactivate within the 30-day window and restore full access.
+   - Enterprise customers have a custom data retention period specified in their
+     contract (typically 60–90 days).
+   We strongly recommend exporting all data before cancelling. Use the data
+   export tool at gigacorp.com/account/export.
+
+
+================================================================================
+## Section: Order Management
+================================================================================
+
+Q: How do I cancel an order?
+A: Orders can be cancelled free of charge if they have NOT yet been shipped.
+   To cancel:
+   1. Go to gigacorp.com/my-orders.
+   2. Find the order and click "Cancel Order."
+   3. Select a cancellation reason and confirm.
+   If the cancel button is greyed out or not available, the order has already
+   been processed for shipment and cannot be cancelled online. In this case,
+   contact support immediately at support@gigacorp.com or 1-800-GIGA-HELP — we
+   will attempt to intercept the shipment. If interception fails, you can return
+   the item once delivered under our standard return policy.
+   Digital goods and subscription fees cannot be cancelled after delivery/
+   activation.
+
+Q: Can I modify my order after placing it?
+A: Order modifications (changing quantity, color, size, or adding items) are
+   possible only within 1 hour of placing the order, and only if the order has
+   not yet entered the fulfillment queue.
+   To request a modification, contact support@gigacorp.com immediately with
+   your order number and the specific change requested. After the 1-hour window
+   or once the order is in fulfillment, modifications are not possible. In that
+   case, you may cancel (if not yet shipped) or return the item after delivery.
+
+Q: Can I change my shipping address after placing an order?
+A: Shipping address changes can be made if the order has NOT yet shipped.
+   Contact support@gigacorp.com or call 1-800-GIGA-HELP as soon as possible
+   with your order number and the new shipping address. Once the carrier has
+   picked up the package, address changes are subject to carrier-specific
+   redirect policies and may incur a fee (typically $15–$20) that GigaCorp
+   will pass on to the customer. International address changes after shipment
+   are generally not possible.
+
+Q: How do I check the status of my order?
+A: You can check your order status in several ways:
+   1. Online: Log in at gigacorp.com/my-orders to see real-time order status.
+   2. Guest Lookup: Visit gigacorp.com/track and enter your order number and
+      the email address used for the order.
+   3. Email: You receive automatic status emails at key milestones: Order
+      Confirmed, Order Processing, Order Shipped, and Order Delivered.
+   4. SMS: Opt in to SMS notifications at checkout or in your account settings
+      to receive text updates (US numbers only).
+   5. Phone: Call 1-800-GIGA-HELP during business hours.
+   Order statuses you may see:
+   - Pending: Payment is being verified.
+   - Processing: Order is being picked and packed.
+   - Shipped: Order is with the carrier.
+   - Out for Delivery: Carrier is delivering today.
+   - Delivered: Carrier has confirmed delivery.
+   - Return Initiated: Return request received.
+   - Refunded: Refund has been processed.
+
+Q: Can I place an order without creating a GigaCorp account?
+A: Yes. GigaCorp supports guest checkout. You will need to provide your email
+   address, shipping address, and payment information. However, without an
+   account, you will not be able to:
+   - View order history online
+   - Initiate returns from the self-service portal (you must contact support)
+   - Access subscription services or manage a service tier
+   We recommend creating a free account for a better experience.
+
+Q: I placed a duplicate order by mistake. What should I do?
+A: Contact support@gigacorp.com or call 1-800-GIGA-HELP as soon as possible,
+   providing both order numbers. If neither order has shipped, we will cancel
+   the duplicate immediately at no charge. If one has already shipped, the
+   delivered order can be returned under our standard return policy.
+
+
+================================================================================
+## Section: Payment & Billing
+================================================================================
+
+Q: What payment methods does GigaCorp accept?
+A: GigaCorp accepts the following payment methods:
+   Credit/Debit Cards:
+   - Visa (including Visa Electron and Visa Debit)
+   - Mastercard (including Maestro)
+   - American Express
+   - Discover
+   Digital Wallets:
+   - PayPal
+   - Apple Pay (Safari browser and iOS app only)
+   - Google Pay (Chrome browser and Android app only)
+   Buy Now, Pay Later (US customers only):
+   - Affirm (for orders $100–$10,000)
+   - Klarna (4 interest-free installments for orders $35–$2,000)
+   Other:
+   - GigaCorp Store Credit / Gift Cards
+   - ACH Bank Transfer (Enterprise accounts with net-30 terms only)
+   - Wire Transfer (Enterprise accounts only, for invoices over $5,000)
+   We do NOT accept cash, checks, money orders, or cryptocurrency.
+   For international customers, all transactions are charged in USD. Currency
+   conversion is handled by your card issuer or PayPal.
+
+Q: How do I request an invoice for my order or subscription?
+A: Invoices are generated automatically for every transaction:
+   - For one-time orders: A receipt/invoice is emailed to you immediately after
+     payment. You can also download it from gigacorp.com/my-orders.
+   - For subscriptions: Monthly or annual invoices are emailed on your billing
+     date. Access all past invoices at gigacorp.com/account/billing.
+   If you need a custom invoice format (e.g., with a PO number, company name,
+   GST number for Indian customers, or VAT number for EU customers), contact
+   billing@gigacorp.com with your requirements and order/account number within
+   30 days of the transaction.
+   Enterprise customers can set up automatic invoice routing to their accounts
+   payable systems — speak with your account manager.
+
+Q: My payment failed. Why and what should I do?
+A: Common reasons for payment failure:
+   1. Insufficient funds or credit limit reached.
+   2. Card expired or incorrect card details entered.
+   3. Billing address does not match bank records (AVS mismatch).
+   4. Bank declined the transaction as suspected fraud (common for first-time
+      international purchases).
+   5. Your card's international transaction feature is disabled (for non-US
+      customers).
+   Steps to resolve:
+   1. Double-check all card details (number, expiry, CVV, billing address).
+   2. Contact your bank to authorize the transaction or lift a hold.
+   3. Try a different payment method.
+   4. If using PayPal, ensure your PayPal balance or linked funding source
+      has sufficient funds.
+   5. If the issue persists, contact support@gigacorp.com — include your order
+      number (if one was created) and the error message you received.
+   Note: Failed payment attempts are NOT charged to your card, but a temporary
+   authorization hold may appear and will clear within 3–5 business days.
+
+Q: Does GigaCorp store my payment information?
+A: GigaCorp does NOT store full card numbers or CVV codes on our servers. All
+   payment processing is handled by our PCI-DSS Level 1 certified payment
+   processor, Stripe. When you save a card for future purchases, only a secure
+   token is stored — not your actual card data. GigaCorp is never in possession
+   of your full card details. For more information, see our Privacy Policy at
+   gigacorp.com/privacy.
+
+Q: Can I get a VAT or GST refund on my order?
+A: GigaCorp currently collects and remits sales tax for US states where we have
+   nexus. For international orders, taxes levied by the destination country
+   (including Indian GST, EU VAT) are collected at the border by customs and
+   are not collected or refundable through GigaCorp.
+   If you are a tax-exempt organization or business in the US, submit your
+   exemption certificate to tax@gigacorp.com before placing your order and we
+   will apply the exemption to future orders. Retroactive tax refunds for past
+   orders require a formal request and may take up to 30 days to process.
+
+Q: My subscription renewed but I forgot to cancel. Can I get a refund?
+A: GigaCorp sends renewal reminder emails 7 days and 3 days before your
+   subscription renews. If you missed them and were charged, contact
+   billing@gigacorp.com within 7 days of the renewal charge. We will review
+   your account usage during the renewal period. If there has been no usage,
+   we will issue a full refund and cancel the subscription. If there has been
+   usage, a prorated refund may be offered at our discretion.
+   This policy applies to monthly subscriptions. Annual subscription refunds
+   after renewal are handled case-by-case.
+
+
+================================================================================
+## Section: Technical Support
+================================================================================
+
+Q: How do I set up my GigaCorp product for the first time?
+A: GigaCorp products come with a Quick Start Guide in the box. For detailed
+   setup instructions:
+   1. Visit docs.gigacorp.com/setup for your specific product model.
+   2. Download the GigaCorp mobile app (iOS App Store / Google Play Store) —
+      it will automatically detect new devices on your network.
+   3. Follow the in-app setup wizard, which includes:
+      a. Connecting the device to your Wi-Fi network
+      b. Creating or logging into your GigaCorp account
+      c. Pairing the device to your account
+      d. Running the initial configuration and calibration sequence
+   4. Watch video tutorials at gigacorp.com/tutorials
+   If you encounter issues during setup, try:
+   - Ensuring your router's 2.4 GHz band is enabled (some GigaCorp devices
+     do not support 5 GHz during initial setup).
+   - Temporarily disabling any VPN on your phone during setup.
+   - Restarting the device by holding the reset button for 10 seconds.
+
+Q: My GigaCorp device is not connecting to Wi-Fi. How do I fix it?
+A: Troubleshooting Wi-Fi connectivity issues:
+   Step 1: Confirm your Wi-Fi password is correct (case-sensitive).
+   Step 2: Check that your router is broadcasting a 2.4 GHz network (device
+           may not support 5 GHz).
+   Step 3: Move the device closer to the router to rule out signal issues.
+   Step 4: Restart your router and the GigaCorp device.
+   Step 5: In the GigaCorp app, go to Settings > Device > Forget Network and
+           re-add the network.
+   Step 6: Check for firmware updates in the app (Settings > Device > Update).
+   Step 7: If your router uses WPA3 security only, temporarily switch to
+           WPA2/WPA3 mixed mode.
+   If none of the above works, perform a factory reset:
+   - Hold the reset pinhole button on the device for 15 seconds until the LED
+     flashes red three times.
+   - Re-run the initial setup process.
+   If the problem persists after a factory reset, contact technical support.
+
+Q: How do I escalate a technical issue if basic troubleshooting doesn't help?
+A: GigaCorp uses a tiered technical support escalation path:
+   TIER 1 — Self-Service:
+   - docs.gigacorp.com: Full knowledge base and troubleshooting guides
+   - GigaCorp App: Built-in diagnostics under Settings > Diagnostics
+   - Community Forum: forum.gigacorp.com
+   TIER 2 — Standard Support:
+   - Email support@gigacorp.com with your device model, firmware version,
+     and a detailed description of the issue.
+   - Live chat during business hours (Pro and Enterprise tiers).
+   - Phone support (Pro and Enterprise tiers): 1-800-GIGA-HELP.
+   TIER 3 — Advanced Technical Support:
+   - If Tier 2 cannot resolve the issue, it is escalated to GigaCorp's
+     Engineering Support team.
+   - You will be given a case number and a dedicated technician.
+   - Resolution timeline: 2–5 business days depending on complexity.
+   TIER 4 — Engineering Escalation (Enterprise only):
+   - Complex or environment-specific issues escalated to the product
+     engineering team.
+   - Resolution timeline: Governed by your Enterprise SLA.
+   - May include remote diagnostic sessions, beta firmware, or custom patches.
+
+Q: How do I update my GigaCorp device's firmware?
+A: Firmware updates can be applied in two ways:
+   Automatic (Recommended):
+   - In the GigaCorp app, go to Settings > Device > Auto-Update and enable it.
+   - Updates are downloaded and applied overnight when the device is idle.
+   Manual:
+   1. Open the GigaCorp app and tap on your device.
+   2. Go to Settings > Device > Firmware > Check for Updates.
+   3. If an update is available, tap "Update Now."
+   4. Do NOT unplug the device during the update (10–15 minutes typical).
+   5. The device will reboot automatically when complete.
+   Release notes for each firmware version are available at
+   gigacorp.com/firmware-notes. We recommend keeping firmware up to date for
+   security patches and new features.
+
+Q: How do I reset my GigaCorp account password?
+A: To reset your password:
+   1. Go to gigacorp.com/login and click "Forgot Password?"
+   2. Enter the email address associated with your account.
+   3. Check your inbox for a password reset email (check spam if not received).
+   4. Click the link in the email (valid for 60 minutes).
+   5. Choose a new password (minimum 12 characters, must include uppercase,
+      lowercase, a number, and a special character).
+   If you no longer have access to the email address on your account, contact
+   support@gigacorp.com with identity verification details and we will assist
+   you through our account recovery process.
+
+Q: Does GigaCorp offer any training or onboarding assistance?
+A: Yes. GigaCorp offers the following training resources:
+   - Self-Service (All Tiers): docs.gigacorp.com, video library, and community
+     forum.
+   - Pro Tier: Monthly live webinar sessions covering product features and best
+     practices. Register at gigacorp.com/webinars.
+   - Enterprise Tier: Up to 2 on-site or virtual instructor-led training
+     sessions per year, delivered by certified GigaCorp trainers. Additional
+     sessions can be purchased at $500/session.
+   - GigaCorp Academy: Online certification courses at academy.gigacorp.com.
+     Courses are free for Pro/Enterprise subscribers and $49/course for Basic.
+
+Q: How do I report a security vulnerability in a GigaCorp product?
+A: GigaCorp takes security extremely seriously. If you believe you have
+   discovered a security vulnerability:
+   - Do NOT publicly disclose the issue until it has been resolved.
+   - Email security@gigacorp.com with a detailed description of the
+     vulnerability, steps to reproduce, and any proof-of-concept code.
+   - We will acknowledge your report within 24 hours and provide a timeline
+     for resolution.
+   - GigaCorp operates a responsible disclosure program and may offer a reward
+     for valid, previously-unknown vulnerabilities through our Bug Bounty
+     Program at gigacorp.com/security/bugbounty.
+
+
+================================================================================
+CONTACT DIRECTORY
+================================================================================
+
+General Support:      support@gigacorp.com       |  1-800-GIGA-HELP
+Billing/Invoices:     billing@gigacorp.com
+Sales/Enterprise:     sales@gigacorp.com
+Security/Bugs:        security@gigacorp.com
+Warranty Claims:      warranty@gigacorp.com
+Trade/Export:         trade@gigacorp.com
+Tax/Exemptions:       tax@gigacorp.com
+Critical (Enterprise): critical@gigacorp.com     |  1-800-GIGA-CRIT
+
+Self-Service Portal:  gigacorp.com
+Documentation:        docs.gigacorp.com
+Community Forum:      forum.gigacorp.com
+Status Page:          status.gigacorp.com
+Academy:              academy.gigacorp.com
+
+Returns Address:
+  GigaCorp Returns Center
+  4500 Innovation Blvd, Suite 100
+  Austin, TX 78701, USA
+
+================================================================================
+END OF GIGACORP FAQ DOCUMENT
+© 2026 GigaCorp Inc. All rights reserved.
+This document is subject to change. For the most current version, visit
+gigacorp.com/faq or contact support@gigacorp.com.
+================================================================================
